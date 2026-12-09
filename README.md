@@ -38,7 +38,7 @@ The board's own crystal also runs about 5 parts per million slow, around 13 seco
 - **extras/ticprec** - The TDC's single-shot precision, one edge timed on two chains
 - **extras/xocal** - A CC1101 radio's crystal measured against the clock
 - **extras/radio433** - 433 MHz receiver, decoded in fabric and stamped with GPS time
-- **docs** - Spec sheet, measurements, verification and roadmap
+- **docs** - Spec sheet, measurements and verification
 
 ### Signal Flow
 ```mermaid
@@ -101,12 +101,6 @@ I made this project to explore:
 - GPS discipline loops and Allan deviation
 - Formal verification and cocotb testing in an open source flow
 - Timestamping radio signals against GPS
-
-## Future Plans
-
-- GPS sawtooth correction from the M8N's qErr
-- Time the OCXO with the TDC instead of counting cycles, to see below 100 s
-- Doppler orbit determination from a recorded satellite pass with an RTL-SDR
 
 <div align="center">
 

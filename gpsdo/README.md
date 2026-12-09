@@ -235,11 +235,3 @@ picoseconds. host/ubx.py parses it, and subtracting qErr from the TDC phase
 of the same pulse should remove most of the 6.5 ns PPS jitter. The parser
 is tested against synthetic frames; routing the M8N UART to the FPGA is
 the hardware side.
-
-## Next
-
-- Time the OCXO against GPS with the TDC instead of counting cycles, to see
-  below 100 s.
-- Drop N to about 700, since half the chain is spare range.
-- Stream cal_mon on the UART, tagged, for live recalibration.
-- The rest is in the [roadmap](../docs/README.md#roadmap).
